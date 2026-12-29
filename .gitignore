@@ -1,0 +1,11 @@
+# dados pessoais
+config.h
+secrets.h
+.env
+
+# arquivos gerados
+build/
+.pio/
+.vscode/
+__pycache__/
+.DS_Store
